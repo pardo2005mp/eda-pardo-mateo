@@ -71,5 +71,7 @@ df["runtime_atipico"] = df.index.isin(fuera.index)
 ## Verificación y decisión
 
 - **Comprobado.** Con la fila repetida salen 11 películas y sin ella, 10, tal como avisó la IA. El trabajo usa 10, porque el duplicado se elimina antes.
-- **Comprobado fuera del dataset.** La IA pidió verificar los formatos que recordaba. Las fuentes externas confirman que *Scarlett* y *Cambridge Spies* son miniseries de cuatro partes y que *The Great Los Angeles Earthquake* se emitió en dos noches. También confirman los 37 minutos de *God Is the Bigger Elvis*. Los enlaces están en el [README](../README.md#5-valores-atípicos).
+- **Diferencias.** Por el mismo motivo cambian otras cifras: sin las atípicas, la desviación estándar es 17,1 (la IA da 16,1) y la regla señalaría otras tres películas (la IA dice dos).
+- **Comprobado fuera del dataset.** La IA pidió verificar los formatos que recordaba. Las fuentes externas confirman que *Scarlett* y *Cambridge Spies* son miniseries de cuatro partes y que *The Great Los Angeles Earthquake* se emitió en dos noches. También confirman los 37 minutos de *God Is the Bigger Elvis*. Las citas están en el [README](../README.md#5-valores-atípicos) y los enlaces, en sus [referencias](../README.md#5-referencias).
 - **Aceptado.** Conservarlas y marcarlas en una columna nueva, `duracion_atipica`.
+- **Ampliado.** El cuaderno aplica la misma regla a las demás columnas numéricas. Esos valores también se conservaron.

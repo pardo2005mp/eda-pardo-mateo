@@ -74,6 +74,6 @@ print("Entre las modas:", d.between(88, 99).sum())
 
 ## Verificación y decisión
 
-- **Comprobado.** Todas las medidas coinciden con las del cuaderno y con las de `verificacion.py`.
+- **Comprobado.** Las medidas de las 94 películas coinciden con las del cuaderno, y `verificacion.py` repite las 21 medidas de la tabla con el mismo resultado.
 - **Aceptado.** Resumir la duración con la mediana y el IQR, y no eliminar las películas extremas.
-- **Ampliado.** La IA advierte que el dataset no dice si las duraciones extremas son cortos o miniseries. Para cuatro de ellas la duda se resolvió con fuentes externas, enlazadas en el [README](../README.md#5-valores-atípicos).
+- **Ampliado.** La IA advierte que el dataset no dice si las duraciones extremas son cortos o miniseries. Para cuatro de ellas la duda se resolvió con las fuentes externas citadas en el [README](../README.md#5-valores-atípicos).

@@ -75,7 +75,8 @@ df["runtime"] = df["runtime"].fillna(df["runtime"].median())
 ## Verificación y decisión
 
 - **Comprobado.** El cuaderno y `verificacion.py` llegan al mismo total por separado: 553 celdas (233 en blanco, 137 listas vacías y 183 ceros).
+- **Diferencias.** La IA calculó con las 99 filas, antes de quitar la repetida: 95 duraciones, una calificación media de 6,04 y una desviación estándar de 39,7 (38,9 al imputar). Con las 98 películas son 94, 6,05 y 39,9 (39,1), las cifras del README.
 - **Aceptado.** Convertir esos huecos en `NaN`, eliminar `homepage` y no rellenar `budget`, `revenue` ni `vote_average`.
-- **Cambiado: `runtime` no se imputó.** La IA propuso usar la mediana porque la desviación estándar apenas cambia. Es cierto, pero el IQR baja de 26 a 23 minutos y las duraciones atípicas pasan de 10 a 13. Con 94 datos reales no hace falta inventar cuatro.
+- **Cambiado: `runtime` no se imputó.** La IA propuso usar la mediana porque solo faltan cuatro datos y la desviación estándar apenas cambia. Es cierto, pero el IQR baja de 26 a 23 minutos y las duraciones atípicas pasan de 10 a 13. Con 94 datos reales no hace falta inventar cuatro.
 - **Cambiado: `belongs_to_collection` se conservó.** Saber qué películas pertenecen a una saga es útil. Las demás llevan la etiqueta "Sin colección", que significa que el archivo no registra ninguna.
 - **Cambiado: `tagline` y `overview` también llevan etiqueta** ("Sin eslogan", "Sin sinopsis"). Son textos descriptivos que no entran en ningún cálculo.

@@ -71,5 +71,5 @@ Comprobados con código en las 99 filas:
 
 - **Comprobado.** El cuaderno da las mismas cifras: 99 filas, 28 columnas (19 de texto, 7 numéricas y 2 de verdadero o falso) y ningún nulo según `info()`.
 - **Aceptado.** La lista de problemas ocultos sirvió de guía para los seis procesos de limpieza.
-- **Ampliado.** La IA avisó de que 8 películas tienen votos anteriores a su estreno. Al contarlos resultaron ser 8468 de 21 816 (38,8 %), y por eso la columna `ratings` se retiró.
+- **Ampliado.** La IA avisó de que 8 películas tienen votos anteriores a su estreno. Al contarlos resultaron ser 8468 de 21 816 (38,8 %). La [evidencia 03](03_tipos_de_datos.md) explica la causa y por qué se retiró la columna `ratings`.
 - **Sin corregir.** *Baby Snakes* figura como `Rumored` aunque tiene fecha de estreno de 1979. El archivo no permite saber cuál de los dos datos está mal, así que se dejó igual.

@@ -63,6 +63,7 @@ relacion(sin_5, "popularidad", "cantidad_votos")
 ## Verificación y decisión
 
 - **Comprobado.** Las correlaciones coinciden con las del cuaderno y con las de `verificacion.py`.
-- **Aceptado.** La prueba de quitar las películas más altas se incorporó al cuaderno: la relación entre popularidad y votos se mantiene (Spearman 0,84), pero la de presupuesto y recaudación cae a 0,37.
+- **Aceptado.** La prueba de quitar las películas con los valores más altos se incorporó al cuaderno: la relación entre popularidad y votos se mantiene (Spearman 0,84), pero la de presupuesto y recaudación cae a 0,37.
 - **Verificado.** La IA dijo que TMDB usa los votos para calcular la popularidad, pero que no lo había comprobado. La [documentación de TMDB](https://developer.themoviedb.org/docs/popularity-and-trending) lo confirma.
 - **Ampliado.** El README añade una matriz con las seis variables numéricas y el número de películas de cada par.
+- **Matizado.** La IA advierte que más votos no significan mejor película, porque entre votos y calificación Spearman es apenas 0,10. Muchas de esas notas salen de muy pocos votos. Al dejar solo las 27 películas con 10 votos o más, la correlación entre popularidad y calificación pasa de 0,02 a 0,53, y con cualquier corte entre 5 y 50 votos queda entre 0,30 y 0,58. Por eso el README no afirma que no haya relación.

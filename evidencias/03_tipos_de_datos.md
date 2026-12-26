@@ -80,6 +80,11 @@ print("calificaciones", pelis["ratings"].map(len).sum(), "de", df["ratings"].str
 
 - **Comprobado.** El cuaderno repite las conversiones: 0 fechas perdidas, 4 celdas cortadas y 0 celdas perdidas al convertir las listas.
 - **Aceptado.** `release_date` a fecha, `id` a texto, cerrar las listas cortadas en el último elemento completo y completar "Germany" en *Liverpool*.
-- **Cambiado: las listas se guardan como nombres separados por `|`** ("Comedy | Crime"), porque así se leen en una tabla y se conservan al exportar a CSV.
+- **Cambiado: las listas se guardan como nombres separados por `|`** ("Comedy | Crime"), porque así se leen en una tabla y se conservan al exportar a CSV. Los códigos, los personajes y los cargos se descartaron, porque el análisis no los usa.
 - **Cambiado: `original_language` y `status` siguen como texto.** El tipo `category` ahorra memoria en tablas grandes, pero con 98 filas no aporta nada.
-- **Ampliado.** Al convertir las fechas de `ratings` se vio que muchos votos son anteriores al estreno, y la columna se retiró. La IA cuenta 21 859 votos y el cuaderno 21 816: los 43 de diferencia son los de la fila repetida de *Unicorn City*.
+- **Diferencia.** La IA cuenta 21 859 votos en `ratings` y el cuaderno, 21 816: los 43 de diferencia son los de la fila repetida de *Unicorn City*.
+- **Cambiado: `ratings` se retiró.** Al convertir sus fechas, 8468 votos (38,8 %) resultaron anteriores al estreno. Para saber por qué, se compararon con un conjunto público de MovieLens, [`ml-latest-small`](https://grouplens.org/datasets/movielens/latest/) (100 836 votos), buscando la misma nota en el mismo segundo:
+  - con la película que MovieLens identifica con ese mismo número coinciden 77 de 83 votos, y los otros seis son de 2018, posteriores al último voto del archivo (agosto de 2017);
+  - con la película correcta, en las siete que tienen votos en ese conjunto, no coincide ninguno de 380.
+
+  El archivo usó el `id` de TMDB como si fuera el de MovieLens, pero cada catálogo tiene su propia numeración: *Toy Story*, por ejemplo, es la 862 en TMDB y la 1 en MovieLens ([README de MovieLens](https://files.grouplens.org/datasets/movielens/ml-latest-README.html)). Los votos son, por tanto, de otras películas.

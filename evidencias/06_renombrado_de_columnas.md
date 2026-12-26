@@ -73,6 +73,7 @@ Dentro de `ratings`, la clave `userId` no está en `snake_case`. Si más adelant
 ## Verificación y decisión
 
 - **Comprobado.** Las 26 columnas originales que quedaban se renombraron, todas siguen en `snake_case` y no hay nombres repetidos.
+- **Diferencia.** La IA escribe que la mediana de `runtime` es 98 porque contó los cuatro ceros. Sin ellos es 99, la cifra del README.
 - **Aceptado.** Casi todos los nombres, incluido `duracion_minutos` en lugar de `duracion_min`, que podría leerse como "duración mínima".
 - **Cambiado.** `ingresos_usd` pasó a `recaudacion_usd`, porque "ingresos" se confunde con ganancia. `voto_promedio` pasó a `calificacion_promedio`. `id_pelicula` pasó a `id_tmdb`, para saber de qué catálogo es cada identificador.
 - **Comprobado fuera del dataset.** La IA pidió confirmar que los importes están en dólares. El [manual de TMDB](https://www.themoviedb.org/bible/movie) indica que presupuesto y recaudación se registran en dólares estadounidenses y sin ajustar por inflación.
