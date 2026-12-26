@@ -447,7 +447,7 @@ Ninguna de estas correlaciones demuestra que una variable cause la otra (NIST/SE
 
 **Herramienta.** Claude Opus 5.6 en Claude Code, el 26 de diciembre de 2026 (Anthropic, 2026).
 
-**Qué hizo la IA.** Mejoro los prompts a partir de la redacción propia, ejecutó uno por cada proceso, generó el código y los gráficos, buscó las fuentes y propuso la primera versión de los textos, incluidas las interpretaciones.
+**Qué hizo la IA.** Mejoro los prompts a partir de la redacción propia, ejecutó uno por cada proceso, generó el código y los gráficos, buscó las fuentes y propuso la primera versión de los textos. Después, las interpretaciones se mejoraron en una segunda redacción, con las frases y el estilo que yo pedí.
 
 **Prompts principales.** Los seis de limpieza están en la [tabla de la Fase 1](#tabla-de-limpieza). Los otros tres son:
 
